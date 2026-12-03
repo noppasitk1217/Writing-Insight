@@ -16,12 +16,23 @@ h3 { font-size: 1.08rem !important; }
     margin-bottom: 0.25rem;
     border-bottom: 1px solid #3e494f;
 }
+.workspace-brand {
+    display: flex;
+    align-items: baseline;
+    gap: 0.35rem 1rem;
+    flex-wrap: wrap;
+}
 .workspace-header h1 {
     font-size: 1.5rem !important;
     line-height: 1.3;
     letter-spacing: -0.025em;
     margin: 0;
     padding: 0 !important;
+}
+.workspace-meta {
+    font-size: 0.85rem;
+    color: #adb9b5;
+    opacity: 0.85;
 }
 .workspace-header p { font-size: 0.85rem; opacity: 0.75; margin: 0; }
 [data-testid="stCaptionContainer"] { line-height: 1.6; color: #adb9b5; }
