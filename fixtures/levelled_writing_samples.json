@@ -1,0 +1,265 @@
+{
+  "purpose": "Original synthetic practice essays. Expected ranges are editorial estimates for the unedited texts, not measured model scores or official IELTS bands.",
+  "cases": [
+    {
+      "case_id": "G01",
+      "rubric_type": "general",
+      "title": "The Missing Lunch Box",
+      "writing_prompt": null,
+      "expected_score_range": [
+        4,
+        7
+      ],
+      "score_rationale": "The reader can identify a lost lunch box, but fragments obscure where it was found and who helped.",
+      "source_case_id": "G07",
+      "essay_file": "samples/general/G01/sample_essay.txt"
+    },
+    {
+      "case_id": "G03",
+      "rubric_type": "general",
+      "title": "A First Shift at the Bakery",
+      "writing_prompt": null,
+      "expected_score_range": [
+        7,
+        10
+      ],
+      "score_rationale": "A sequence of events is recoverable. Missing subjects, verb forms, and time markers repeatedly slow the reader.",
+      "source_case_id": "G08",
+      "essay_file": "samples/general/G03/sample_essay.txt"
+    },
+    {
+      "case_id": "G04",
+      "rubric_type": "general",
+      "title": "The Broken Umbrella",
+      "writing_prompt": null,
+      "expected_score_range": [
+        9,
+        12
+      ],
+      "score_rationale": "The past-time story has a clear ending and concrete details. Tense and agreement errors recur.",
+      "source_case_id": "G09",
+      "essay_file": "samples/general/G04/sample_essay.txt"
+    },
+    {
+      "case_id": "G05",
+      "rubric_type": "general",
+      "title": "A Longer Lunch Break",
+      "writing_prompt": null,
+      "expected_score_range": [
+        10,
+        13
+      ],
+      "score_rationale": "The proposal is understandable and mostly grammatical. Repetition and circular reasons limit its development.",
+      "source_case_id": "G10",
+      "essay_file": "samples/general/G05/sample_essay.txt"
+    },
+    {
+      "case_id": "G08",
+      "rubric_type": "general",
+      "title": "Instructions for Borrowing My Camera",
+      "writing_prompt": null,
+      "expected_score_range": [
+        12,
+        15
+      ],
+      "score_rationale": "Instructions are ordered and usable. Several article and verb errors remain, but details make the task clear.",
+      "source_case_id": "G11",
+      "essay_file": "samples/general/G08/sample_essay.txt"
+    },
+    {
+      "case_id": "G11",
+      "rubric_type": "general",
+      "title": "The Empty Seat on the Bus",
+      "writing_prompt": null,
+      "expected_score_range": [
+        13,
+        16
+      ],
+      "score_rationale": "Accurate simple prose and a concrete observation carry the story. The ending makes a broad claim from one encounter.",
+      "source_case_id": "G12",
+      "essay_file": "samples/general/G11/sample_essay.txt"
+    },
+    {
+      "case_id": "G12",
+      "rubric_type": "general",
+      "title": "Two Ways to Learn a Song",
+      "writing_prompt": null,
+      "expected_score_range": [
+        14,
+        17
+      ],
+      "score_rationale": "A clear comparison uses specific musical examples. The conclusion could explain when to switch between the two approaches.",
+      "source_case_id": "G13",
+      "essay_file": "samples/general/G12/sample_essay.txt"
+    },
+    {
+      "case_id": "G13",
+      "rubric_type": "general",
+      "title": "A Notice Nobody Read",
+      "writing_prompt": null,
+      "expected_score_range": [
+        16,
+        18
+      ],
+      "score_rationale": "A specific problem, a practical change, and an observable result support a coherent reflection in precise language.",
+      "source_case_id": "G14",
+      "essay_file": "samples/general/G13/sample_essay.txt"
+    },
+    {
+      "case_id": "G14",
+      "rubric_type": "general",
+      "title": "The Cost of a Free Piano",
+      "writing_prompt": null,
+      "expected_score_range": [
+        17,
+        19
+      ],
+      "score_rationale": "Precise details develop a credible change of mind. The closing reflection follows from the narrator's decision.",
+      "source_case_id": "G15",
+      "essay_file": "samples/general/G14/sample_essay.txt"
+    },
+    {
+      "case_id": "G16",
+      "rubric_type": "general",
+      "title": "What the Tide Table Leaves Out",
+      "writing_prompt": null,
+      "expected_score_range": [
+        18,
+        20
+      ],
+      "score_rationale": "Controlled imagery and a sustained contrast connect a technical observation to a personal decision without overstating it.",
+      "source_case_id": "G16",
+      "essay_file": "samples/general/G16/sample_essay.txt"
+    },
+    {
+      "case_id": "I01",
+      "rubric_type": "ielts_task2",
+      "title": "A Town Without Cars",
+      "writing_prompt": "Some towns close their centres to cars on Sundays. Do the advantages outweigh the disadvantages?",
+      "expected_score_range": [
+        2.5,
+        3.5
+      ],
+      "score_rationale": "A few relevant words and one recognisable opinion convey a basic message. Fragments and the very short response leave the comparison undeveloped.",
+      "source_case_id": "I07",
+      "essay_file": "samples/ielts/I01/sample_essay.txt"
+    },
+    {
+      "case_id": "I02",
+      "rubric_type": "ielts_task2",
+      "title": "Learning to Cook at School",
+      "writing_prompt": "Some people think all secondary students should learn to cook at school. To what extent do you agree or disagree?",
+      "expected_score_range": [
+        3.5,
+        4.5
+      ],
+      "score_rationale": "The position and a personal example are identifiable. Frequent grammatical breakdowns, repetition, and limited development restrict the response.",
+      "source_case_id": "I08",
+      "essay_file": "samples/ielts/I02/sample_essay.txt"
+    },
+    {
+      "case_id": "I03",
+      "rubric_type": "ielts_task2",
+      "title": "Longer Opening Hours at Museums",
+      "writing_prompt": "Museums should stay open in the evening to attract more local visitors. To what extent do you agree or disagree?",
+      "expected_score_range": [
+        4,
+        5
+      ],
+      "score_rationale": "There is a relevant position and an example, but repeated claims, limited support, frequent agreement errors and a short response constrain the band.",
+      "source_case_id": "I09",
+      "essay_file": "samples/ielts/I03/sample_essay.txt"
+    },
+    {
+      "case_id": "I04",
+      "rubric_type": "ielts_task2",
+      "title": "The Value of Repair Lessons",
+      "writing_prompt": "Why do many people replace household items instead of repairing them? What could encourage more repairs?",
+      "expected_score_range": [
+        4.5,
+        5.5
+      ],
+      "score_rationale": "Both questions receive an answer. A concrete kettle example helps, but repeated ideas and weak control of articles and agreement limit precision.",
+      "source_case_id": "I10",
+      "essay_file": "samples/ielts/I04/sample_essay.txt"
+    },
+    {
+      "case_id": "I06",
+      "rubric_type": "ielts_task2",
+      "title": "Should Homework Be Optional?",
+      "writing_prompt": "Some teachers make homework optional for teenagers. Do the benefits of this approach outweigh its drawbacks?",
+      "expected_score_range": [
+        5,
+        6
+      ],
+      "score_rationale": "A relevant, reasonably fluent story illustrates one benefit. The argument returns to the same example and gives little support to the supposed drawback.",
+      "source_case_id": "I11",
+      "essay_file": "samples/ielts/I06/sample_essay.txt"
+    },
+    {
+      "case_id": "I08",
+      "rubric_type": "ielts_task2",
+      "title": "Moving the Morning Bell",
+      "writing_prompt": "Secondary schools should start later in the morning. Discuss the benefits and drawbacks and give your opinion.",
+      "expected_score_range": [
+        5.5,
+        6.5
+      ],
+      "score_rationale": "The response covers both sides and takes a position. Everyday examples support it, while broad claims and some awkward phrasing limit its precision.",
+      "source_case_id": "I12",
+      "essay_file": "samples/ielts/I08/sample_essay.txt"
+    },
+    {
+      "case_id": "I11",
+      "rubric_type": "ielts_task2",
+      "title": "Keeping a Village Post Office",
+      "writing_prompt": "Some people say public money should keep rural post offices open. Others believe online services are sufficient. Discuss both views and give your opinion.",
+      "expected_score_range": [
+        6,
+        7
+      ],
+      "score_rationale": "Both views receive relevant support and the writer proposes a compromise. The practical test for choosing which branches to fund remains fairly broad.",
+      "source_case_id": "I13",
+      "essay_file": "samples/ielts/I11/sample_essay.txt"
+    },
+    {
+      "case_id": "I13",
+      "rubric_type": "ielts_task2",
+      "title": "Who Gets the Last Train?",
+      "writing_prompt": "A city can afford either later trains at night or more frequent trains during the day. Which should it choose, and why?",
+      "expected_score_range": [
+        6.5,
+        7.5
+      ],
+      "score_rationale": "The writer weighs a concrete access problem against a plausible alternative. Organisation is clear, though the proposed measure of demand has limitations.",
+      "source_case_id": "I14",
+      "essay_file": "samples/ielts/I13/sample_essay.txt"
+    },
+    {
+      "case_id": "I15",
+      "rubric_type": "ielts_task2",
+      "title": "A Deposit on Takeaway Cups",
+      "writing_prompt": "Should cafés be required to charge a refundable deposit on reusable takeaway cups? Give reasons and consider an objection.",
+      "expected_score_range": [
+        7,
+        8
+      ],
+      "score_rationale": "A precise position is supported by a causal argument and a well-developed objection. One operational assumption about retailers sharing costs is left open.",
+      "source_case_id": "I15",
+      "essay_file": "samples/ielts/I15/sample_essay.txt"
+    },
+    {
+      "case_id": "I16",
+      "rubric_type": "ielts_task2",
+      "title": "What Should a Flood Grant Pay For?",
+      "writing_prompt": "After repeated floods, should governments subsidise rebuilding in the same place or help residents relocate? Discuss both views and give your opinion.",
+      "expected_score_range": [
+        8,
+        9
+      ],
+      "score_rationale": "Both positions are developed through specific consequences. The final funding rule addresses tenants, future risk and the limits of the available evidence.",
+      "source_case_id": "I16",
+      "essay_file": "samples/ielts/I16/sample_essay.txt"
+    }
+  ]
+}

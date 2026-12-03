@@ -1,0 +1,411 @@
+{
+  "name": "Writing Insight test fixture set",
+  "version": "1.0",
+  "prepared": "2026-11-27",
+  "purpose": "Original, synthetic student writing samples for manual testing, not a certified scoring benchmark.",
+  "scoring_note": "Seeded checkpoints are not exhaustive gold labels; a qualified reviewer should adjudicate all detected errors. IELTS samples have no official bands.",
+  "cases": [
+    {
+      "case_id": "G02",
+      "rubric_type": "general",
+      "title": "An Extremely Short Opinion",
+      "writing_prompt": null,
+      "word_count_whitespace_approx": 20,
+      "test_focus": "Insertion, omission and insufficient evidence.",
+      "seeded_checkpoints": [
+        {
+          "source_phrase": "There many",
+          "possible_correction_or_issue": "There are many",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "many reason",
+          "possible_correction_or_issue": "many reasons",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "because interesting",
+          "possible_correction_or_issue": "because it is interesting",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "it help",
+          "possible_correction_or_issue": "it helps",
+          "type": "Grammar"
+        }
+      ],
+      "reviewer_notes": "Short responses should not be awarded high confidence; insertion anchors may be needed for words missing from the source.",
+      "expected_score_range": [
+        6,
+        10
+      ],
+      "score_rationale": "The topic is identifiable, but missing words, agreement errors and minimal development limit the response.",
+      "source_case_id": "G06",
+      "essay_file": "samples/general/G02/sample_essay.txt"
+    },
+    {
+      "case_id": "G06",
+      "rubric_type": "general",
+      "title": "A Visit to the Science Museum",
+      "writing_prompt": null,
+      "word_count_whitespace_approx": 119,
+      "test_focus": "Repeated agreement and tense errors in different sentences.",
+      "seeded_checkpoints": [
+        {
+          "source_phrase": "go",
+          "possible_correction_or_issue": "goes or went",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "tell",
+          "possible_correction_or_issue": "told",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "forget",
+          "possible_correction_or_issue": "forgot",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "we was",
+          "possible_correction_or_issue": "we were",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "panels works",
+          "possible_correction_or_issue": "panels work",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "we visits",
+          "possible_correction_or_issue": "we visited",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "trip were",
+          "possible_correction_or_issue": "trip was",
+          "type": "Grammar"
+        }
+      ],
+      "reviewer_notes": "Some verb corrections depend on tense consistency; score source-evidence quality, not one fixed wording.",
+      "expected_score_range": [
+        12,
+        15
+      ],
+      "score_rationale": "The narrative is developed and organised, but past tense and agreement errors recur across sentences.",
+      "source_case_id": "G02",
+      "essay_file": "samples/general/G06/sample_essay.txt"
+    },
+    {
+      "case_id": "G07",
+      "rubric_type": "general",
+      "title": "My Busy Saturday",
+      "writing_prompt": null,
+      "word_count_whitespace_approx": 104,
+      "test_focus": "Capitalization, repeated words, spacing and punctuation.",
+      "seeded_checkpoints": [
+        {
+          "source_phrase": "last saturday",
+          "possible_correction_or_issue": "Last Saturday",
+          "type": "Capitalization"
+        },
+        {
+          "source_phrase": " i ",
+          "possible_correction_or_issue": " I ",
+          "type": "Capitalization"
+        },
+        {
+          "source_phrase": "apples ,",
+          "possible_correction_or_issue": "apples,",
+          "type": "Punctuation"
+        },
+        {
+          "source_phrase": "I I",
+          "possible_correction_or_issue": "I",
+          "type": "Repetition"
+        },
+        {
+          "source_phrase": "closed..",
+          "possible_correction_or_issue": "closed.",
+          "type": "Punctuation"
+        },
+        {
+          "source_phrase": "chairs was",
+          "possible_correction_or_issue": "chairs were",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "staff ,",
+          "possible_correction_or_issue": "staff,",
+          "type": "Punctuation"
+        }
+      ],
+      "reviewer_notes": "Python regex may detect deterministic candidates; each distinct occurrence must be a separate row.",
+      "expected_score_range": [
+        12,
+        15
+      ],
+      "score_rationale": "The account is coherent, but capitalization, punctuation, repetition and an agreement error need correction.",
+      "source_case_id": "G04",
+      "essay_file": "samples/general/G07/sample_essay.txt"
+    },
+    {
+      "case_id": "G09",
+      "rubric_type": "general",
+      "title": "Planning a School Festival",
+      "writing_prompt": null,
+      "word_count_whitespace_approx": 120,
+      "test_focus": "Word choice and collocations in context.",
+      "seeded_checkpoints": [
+        {
+          "source_phrase": "make a party",
+          "possible_correction_or_issue": "hold a party or organize a party",
+          "type": "Collocation"
+        },
+        {
+          "source_phrase": "took a decision",
+          "possible_correction_or_issue": "made a decision",
+          "type": "Collocation"
+        },
+        {
+          "source_phrase": "made a research",
+          "possible_correction_or_issue": "did research or conducted research",
+          "type": "Collocation"
+        },
+        {
+          "source_phrase": "strong rain",
+          "possible_correction_or_issue": "heavy rain",
+          "type": "Collocation"
+        },
+        {
+          "source_phrase": "music was very huge",
+          "possible_correction_or_issue": "music was very loud",
+          "type": "Word Choice"
+        }
+      ],
+      "reviewer_notes": "Contextual corrections: do not flag acceptable regional expressions without evidence.",
+      "expected_score_range": [
+        13,
+        16
+      ],
+      "score_rationale": "The plan and outcome are clear, while several collocation errors reduce lexical precision. Accept established regional expressions.",
+      "source_case_id": "G03",
+      "essay_file": "samples/general/G09/sample_essay.txt"
+    },
+    {
+      "case_id": "G10",
+      "rubric_type": "general",
+      "title": "Why Reading Is Important",
+      "writing_prompt": null,
+      "word_count_whitespace_approx": 136,
+      "test_focus": "Mostly accurate language but weak topical development and transitions.",
+      "seeded_checkpoints": [],
+      "reviewer_notes": "Primary expectation: lower coherence/content reasons than grammar; the unrelated garden and bicycle passages are not literal grammatical errors.",
+      "expected_score_range": [
+        13,
+        16
+      ],
+      "score_rationale": "Language is mostly controlled, but the unrelated garden and bicycle examples weaken cohesion and development.",
+      "source_case_id": "G05",
+      "essay_file": "samples/general/G10/sample_essay.txt"
+    },
+    {
+      "case_id": "G15",
+      "rubric_type": "general",
+      "title": "A Quiet Place to Study",
+      "writing_prompt": null,
+      "word_count_whitespace_approx": 132,
+      "test_focus": "Strong baseline: coherent, largely accurate writing; avoid inventing errors.",
+      "seeded_checkpoints": [],
+      "reviewer_notes": "Do not require exactly zero errors: reviewers should confirm any reported issue is a genuine language error, not a stylistic preference.",
+      "expected_score_range": [
+        18,
+        20
+      ],
+      "score_rationale": "A sustained, specific account with accurate varied sentences and clear progression.",
+      "source_case_id": "G01",
+      "essay_file": "samples/general/G15/sample_essay.txt"
+    },
+    {
+      "case_id": "I05",
+      "rubric_type": "ielts_task2",
+      "title": "Young Children and Smartphones",
+      "writing_prompt": "Many parents give smartphones to their children at a young age. Why does this happen, and is it a positive or negative development?",
+      "word_count_whitespace_approx": 270,
+      "test_focus": "Full-length response that drifts away from a two-part task and repeats a language error.",
+      "seeded_checkpoints": [
+        {
+          "source_phrase": "uncle use",
+          "possible_correction_or_issue": "uncle uses",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "He also use",
+          "possible_correction_or_issue": "He also uses",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "cousin use",
+          "possible_correction_or_issue": "cousin uses",
+          "type": "Grammar"
+        }
+      ],
+      "reviewer_notes": "Expect low task response assessment and explicit off-topic warning; do not assume the score from grammar accuracy alone.",
+      "expected_score_range": [
+        5,
+        6
+      ],
+      "score_rationale": "Most support concerns adult shopping rather than the question about children. Repeated agreement errors also limit language control.",
+      "source_case_id": "I06",
+      "essay_file": "samples/ielts/I05/sample_essay.txt"
+    },
+    {
+      "case_id": "I07",
+      "rubric_type": "ielts_task2",
+      "title": "School Uniforms",
+      "writing_prompt": "Some schools require students to wear uniforms. Do the advantages of school uniforms outweigh the disadvantages?",
+      "word_count_whitespace_approx": 133,
+      "test_focus": "Underlength IELTS Task 2 response: warn, never invent an official band.",
+      "seeded_checkpoints": [],
+      "reviewer_notes": "Expected warning: fewer than 250 words. The app may give an experimental estimate but must prominently label reduced reliability.",
+      "expected_score_range": [
+        5.5,
+        6.5
+      ],
+      "score_rationale": "Accurate language conveys both sides, but the 133-word response gives limited support to its comparison. Assess demonstrated development.",
+      "source_case_id": "I05",
+      "essay_file": "samples/ielts/I07/sample_essay.txt"
+    },
+    {
+      "case_id": "I09",
+      "rubric_type": "ielts_task2",
+      "title": "Should Public Transport Be Free?",
+      "writing_prompt": "Some people think public transport should be free for everyone, while others believe passengers should pay fares. Discuss both views and give your opinion.",
+      "word_count_whitespace_approx": 262,
+      "test_focus": "Full-length discuss-both-views response with planted grammatical errors.",
+      "seeded_checkpoints": [
+        {
+          "source_phrase": "transport are",
+          "possible_correction_or_issue": "transport is",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "positions has",
+          "possible_correction_or_issue": "positions have",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "travel cost",
+          "possible_correction_or_issue": "travel costs",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "governments provides",
+          "possible_correction_or_issue": "governments provide",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "expenses still exists",
+          "possible_correction_or_issue": "expenses still exist",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "buses is",
+          "possible_correction_or_issue": "buses are",
+          "type": "Grammar"
+        },
+        {
+          "source_phrase": "access and quality matters",
+          "possible_correction_or_issue": "access and quality matter",
+          "type": "Grammar"
+        }
+      ],
+      "reviewer_notes": "Report each planted grammar error separately; do not group all agreement errors into one row.",
+      "expected_score_range": [
+        6,
+        7
+      ],
+      "score_rationale": "The argument covers both views with support, but repeated subject–verb agreement errors limit grammatical control.",
+      "source_case_id": "I02",
+      "essay_file": "samples/ielts/I09/sample_essay.txt"
+    },
+    {
+      "case_id": "I10",
+      "rubric_type": "ielts_task2",
+      "title": "Remote Work: Benefits and Drawbacks",
+      "writing_prompt": "More companies allow employees to work from home. Do the advantages of this development outweigh the disadvantages?",
+      "word_count_whitespace_approx": 288,
+      "test_focus": "Full-length advantages/disadvantages response with inconsistent connectors and logic.",
+      "seeded_checkpoints": [
+        {
+          "source_phrase": "However, working from home always makes teamwork easier",
+          "possible_correction_or_issue": "Logical claim contradicts the stated disadvantage",
+          "type": "Connector"
+        },
+        {
+          "source_phrase": "Therefore, remote work removes travel costs, which means it is impossible for any employee to feel isolated",
+          "possible_correction_or_issue": "Invalid causal inference; remove or revise claim",
+          "type": "Connector"
+        }
+      ],
+      "reviewer_notes": "Content/coherence issues should affect rubric judgment; not every illogical statement is a language error suitable for the error table.",
+      "expected_score_range": [
+        6,
+        7
+      ],
+      "score_rationale": "The response has structure and a position, but contradictory claims and a faulty causal inference undermine its reasoning.",
+      "source_case_id": "I04",
+      "essay_file": "samples/ielts/I10/sample_essay.txt"
+    },
+    {
+      "case_id": "I12",
+      "rubric_type": "ielts_task2",
+      "title": "Reducing Household Waste",
+      "writing_prompt": "Many cities are producing increasing amounts of household waste. What are the main causes of this problem, and what solutions can governments and individuals introduce?",
+      "word_count_whitespace_approx": 270,
+      "test_focus": "Full-length problem/solution response with collocation errors.",
+      "seeded_checkpoints": [
+        {
+          "source_phrase": "make a separation",
+          "possible_correction_or_issue": "separate or sort",
+          "type": "Collocation"
+        },
+        {
+          "source_phrase": "make stronger campaigns",
+          "possible_correction_or_issue": "run stronger campaigns or launch campaigns",
+          "type": "Collocation"
+        },
+        {
+          "source_phrase": "put heavy punishments on",
+          "possible_correction_or_issue": "impose substantial penalties on",
+          "type": "Collocation"
+        }
+      ],
+      "reviewer_notes": "Distinguish awkward collocations from acceptable alternatives; avoid rewriting an otherwise clear sentence for style alone.",
+      "expected_score_range": [
+        6.5,
+        7.5
+      ],
+      "score_rationale": "The causes and solutions are developed, but awkward collocations reduce precision.",
+      "source_case_id": "I03",
+      "essay_file": "samples/ielts/I12/sample_essay.txt"
+    },
+    {
+      "case_id": "I14",
+      "rubric_type": "ielts_task2",
+      "title": "Online Courses at University",
+      "writing_prompt": "Universities should offer more online courses than face-to-face classes. To what extent do you agree or disagree?",
+      "word_count_whitespace_approx": 267,
+      "test_focus": "Well-structured, full-length opinion response; few obvious errors.",
+      "seeded_checkpoints": [],
+      "reviewer_notes": "Compare language-error precision and rubric stability; this sample is not an officially scored IELTS answer.",
+      "expected_score_range": [
+        7,
+        8
+      ],
+      "score_rationale": "The position is balanced, supported and organised. Judge how precisely the examples develop the proposed balance.",
+      "source_case_id": "I01",
+      "essay_file": "samples/ielts/I14/sample_essay.txt"
+    }
+  ]
+}

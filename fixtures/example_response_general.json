@@ -1,0 +1,81 @@
+{
+  "rubric_type": "general",
+  "assessment": [
+    {
+      "criterion": "Grammar",
+      "score": 2,
+      "reason": "Several subject–verb agreement errors occur."
+    },
+    {
+      "criterion": "Lexical Resource",
+      "score": 3,
+      "reason": "Vocabulary is simple but meaning is generally understandable."
+    },
+    {
+      "criterion": "Coherence & Cohesion",
+      "score": 3,
+      "reason": "Two sentences are connected logically but development is limited."
+    },
+    {
+      "criterion": "Content & Idea Development",
+      "score": 2,
+      "reason": "The short passage provides little supporting detail."
+    }
+  ],
+  "errors": [
+    {
+      "paragraph": 1,
+      "sentence": 1,
+      "occurrence": 1,
+      "operation": "replace",
+      "original": "go",
+      "correction": "goes",
+      "error_type": "Grammar",
+      "explanation": "The singular subject my brother requires goes.",
+      "anchor_left": "",
+      "anchor_right": ""
+    },
+    {
+      "paragraph": 1,
+      "sentence": 1,
+      "occurrence": 1,
+      "operation": "replace",
+      "original": "everyday",
+      "correction": "every day",
+      "error_type": "Word Choice",
+      "explanation": "The two-word phrase every day expresses frequency.",
+      "anchor_left": "",
+      "anchor_right": ""
+    },
+    {
+      "paragraph": 1,
+      "sentence": 2,
+      "occurrence": 1,
+      "operation": "replace",
+      "original": "don't",
+      "correction": "doesn't",
+      "error_type": "Grammar",
+      "explanation": "The singular subject he takes does not.",
+      "anchor_left": "",
+      "anchor_right": ""
+    },
+    {
+      "paragraph": 1,
+      "sentence": 2,
+      "occurrence": 1,
+      "operation": "replace",
+      "original": "study",
+      "correction": "studies",
+      "error_type": "Grammar",
+      "explanation": "The third-person singular present form is studies.",
+      "anchor_left": "",
+      "anchor_right": ""
+    }
+  ],
+  "suggestions": [],
+  "review": {
+    "paragraphs_reviewed": 1,
+    "sentences_reviewed": 2,
+    "review_complete": true
+  }
+}

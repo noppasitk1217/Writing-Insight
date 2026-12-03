@@ -1,0 +1,12 @@
+# Never commit credentials
+.streamlit/secrets.toml
+.env
+
+# Python / local artifacts
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+desktop.ini
